@@ -23,8 +23,8 @@ fim desta página).*
 |---|---|
 | ![Uma conversa no começo do jogo](imagens/fotos/01.jpg) | ![Uma luta](imagens/fotos/02.jpg) |
 | Uma conversa no começo do jogo | Luta |
-| ![Tela de escolha do nome](imagens/fotos/03.jpg) | ![Pescaria: escolha da vara](imagens/fotos/04.jpg) |
-| Escolha do nome | Pescaria |
+| ![Tela de escolha do nome](imagens/fotos/03.jpg) | ![Menu de itens](imagens/fotos/05.jpg) |
+| Escolha do nome | Menu de itens |
 
 ## 📥 Download
 
