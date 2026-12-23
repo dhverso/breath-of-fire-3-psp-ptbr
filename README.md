@@ -56,8 +56,8 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 | Letreiros desenhados no cenário | Fazem parte da arte do jogo. |
 | Teclado de nome sem acentos | O teclado do jogo original não tem essas letras. |
 
-**Pode aparecer em inglês:** textos de poema da vila das fadas que já são provisórios no original, e o conteúdo
-enviado a outro PSP pela opção de compartilhar (não testado).
+**Pode aparecer em inglês:** o "NEW TITLE" no título dos poemas da vila das fadas (é assim no jogo original em
+inglês) e o conteúdo enviado a outro PSP pela opção de compartilhar (não testado).
 
 ## 💿 O que você precisa
 
@@ -81,8 +81,10 @@ Aplique o `.xdelta` na sua ISO europeia. O resultado é uma ISO nova, um pouco m
 - **🖥️ No PC:** use o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher): em *Original file* escolha a sua
   ISO, em *XDelta patch* escolha o `.xdelta` e clique em *Apply patch*. Ele grava por cima do arquivo escolhido, então
   **trabalhe numa cópia** da ISO.
-- **⌨️ Pela linha de comando:** `xdelta3 -d -s "original.iso" BOF3_PTBR_v1.0.xdelta "Breath of Fire III PT-BR.iso"`
-- **🎮 Onde jogar:** abra a ISO nova no PPSSPP.
+- **⌨️ Pela linha de comando:** `xdelta3 -d -s "original.iso" ARQUIVO.xdelta "Breath of Fire III PT-BR.iso"` (troque `ARQUIVO.xdelta` pelo nome do
+  arquivo que veio no zip)
+- **🎮 Onde jogar:** abra a ISO nova no PPSSPP. No PPSSPP do celular, aplique o patch no computador e copie a ISO nova para o
+  celular (a tradução não foi testada no celular).
 - **Para atualizar** a partir de uma versão anterior, aplique o patch novo na **ISO europeia original**, não na já
   traduzida.
 
@@ -90,7 +92,8 @@ Aplique o `.xdelta` na sua ISO europeia. O resultado é uma ISO nova, um pouco m
 
 - Baixe a tradução **só pela página de [Releases](../../releases) deste repositório**.
 - Faça backup do seu save antes de jogar.
-- O executável do jogo não é alterado.
+- Os arquivos do programa do jogo (`EBOOT.BIN` e `BOOT.BIN`) ficam iguais no disco. Os nomes, os menus e algumas
+  instruções que moram neles são trocados na memória, por arquivos de dados da tradução, enquanto o jogo roda.
 
 ## ❓ Não funcionou?
 
