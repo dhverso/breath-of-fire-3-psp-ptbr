@@ -1,0 +1,21 @@
+Breath of Fire III (PSP) — Tradução PT-BR
+Termos de uso
+
+1. Esta tradução é feita por fãs, gratuita e sem fins lucrativos. Ela não tem nenhuma ligação com a CAPCOM, a Sony ou
+   qualquer outra empresa, e não é oficial nem aprovada por elas.
+
+2. Você pode baixar, usar e compartilhar a tradução de graça, desde que:
+   - não a venda nem cobre por ela, sozinha ou junto com outros arquivos;
+   - não a use para monetizar nada (pacotes pagos, sites com cobrança para baixar etc.);
+   - não distribua o jogo nem arquivos originais dele;
+   - mantenha os créditos e este aviso ao redistribuí-la.
+
+3. Para usar a tradução, é preciso ter a sua própria cópia do jogo original (PSP, versão europeia). O pacote
+   contém só as diferenças da tradução e não funciona sem o jogo.
+
+4. Breath of Fire III e todos os nomes, marcas, personagens e conteúdos do jogo pertencem aos seus donos (© CAPCOM).
+
+5. A tradução é fornecida "como está", sem garantias. Os autores não se responsabilizam por perda de saves, dados ou
+   qualquer outro problema. Faça backup antes de usar.
+
+6. Se você é detentor de algum direito e quer que algo seja retirado, entre em contato pelo repositório do projeto.
