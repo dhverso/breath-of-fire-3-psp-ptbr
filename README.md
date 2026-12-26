@@ -21,10 +21,10 @@ fim desta página).*
 
 | | |
 |---|---|
-| ![Uma conversa no começo do jogo](imagens/fotos/01.jpg) | ![Uma luta](imagens/fotos/02.jpg) |
-| Uma conversa no começo do jogo | Luta |
-| ![Tela de escolha do nome](imagens/fotos/03.jpg) | ![Menu de itens](imagens/fotos/05.jpg) |
-| Escolha do nome | Menu de itens |
+| ![Tela inicial](imagens/fotos/06.jpg) | ![Conversa](imagens/fotos/07.jpg) |
+| Tela inicial | Conversa |
+| ![Menu do jogo](imagens/fotos/08.jpg) | ![Luta](imagens/fotos/09.jpg) |
+| Menu do jogo | Luta |
 
 ## 📥 Download
 
