@@ -65,6 +65,9 @@ inglês) e o conteúdo enviado a outro PSP pela opção de compartilhar (não te
 - O emulador **[PPSSPP](https://www.ppsspp.org)**. A tradução foi feita e testada nele e **não foi testada num PSP de
   verdade**: no console, os nomes e menus em português podem não funcionar ou o jogo pode travar.
 
+> **Nota:** a versão europeia foi escolhida porque é a única de PSP em inglês. A outra versão de PSP é a japonesa, que não
+> serve.
+
 Confira se a sua ISO é a certa (sem modificação):
 
 | | |
