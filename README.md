@@ -25,6 +25,8 @@ fim desta página).*
 | Tela inicial | Conversa |
 | ![Menu do jogo](imagens/fotos/08.jpg) | ![Luta](imagens/fotos/09.jpg) |
 | Menu do jogo | Luta |
+| ![O golpe Soprinho](imagens/fotos/11.jpg) | ![Opções](imagens/fotos/12.jpg) |
+| O golpe Soprinho | Opções |
 
 ## 📥 Download
 
